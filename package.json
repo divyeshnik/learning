@@ -1,0 +1,33 @@
+{
+  "name": "developer-learning-hub",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "validate:data": "node scripts/validate-data.mjs",
+    "check:build": "node scripts/verify-build.mjs",
+    "check:git": "node scripts/check-git-hygiene.mjs",
+    "audit:prod": "npm audit --omit=dev --audit-level=high",
+    "precheck": "node scripts/precheck.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "vite": "^7.3.8"
+  }
+}

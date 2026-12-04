@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Developer Learning Hub — Personal interactive study workspace for React and Node.js concepts, code examples, and quick revision."
+    />
+    <meta name="theme-color" content="#4f46e5" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="DevHub" />
+    <link rel="icon" type="image/svg+xml" href="/icons/icon.svg" />
+    <link rel="apple-touch-icon" href="/icons/icon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <title>Developer Learning Hub</title>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('dlh_theme');
+          var theme = saved ? JSON.parse(saved) : null;
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = theme === 'dark' || (!theme && prefersDark);
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-DfSQCCxX.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-react-CZRh0eFp.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-icons-B3ckN_8e.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-CbbpMKTA.css">
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased dark:bg-zinc-950 dark:text-zinc-100">
+    <div id="root"></div>
+  </body>
+</html>
